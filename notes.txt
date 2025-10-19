@@ -1,0 +1,7 @@
+for files containing PIL,
+1. Create venv --> python3 -m venv .venv
+2. Activate venv --> source .venv/bin/activate
+3. Install Pillow --> pip install Pillow
+
+for files containing numpy,
+1. in venv --> pip intall numpy
